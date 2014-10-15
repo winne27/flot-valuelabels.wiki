@@ -34,7 +34,9 @@ h3. Options
 * showAsHtml: @true@ to show labels using DIVs and @false@ to use HTMLCanvasElement.fillText. You must load plot.css if using this. (default: @false@)
 * showLastValue: @true@ only shows the last value in the series (for the y-axis); @false@ shows all the values. (default: @false@)
 * hideSame: @true@ hides consecutive labels of the same value, @false@ show them all. (default: @true@)
-* hideZero: @true@ hides zeor values (default: @false@) 
+* hideZero: @true@ hides zero values (default: @false@)
+* plotAxis: Set to the axis values you wish to plot. (default: ''y')
+* align: aligns the labels. Possible values are 'start', 'left', 'center' and 'right'. (default: 'start')
 
 
 h3. Examples
