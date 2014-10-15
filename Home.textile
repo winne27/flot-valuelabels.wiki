@@ -30,9 +30,9 @@ Value Labels is quite simple to be used. Just place the plugin in your JavaScrip
 
 h3. Options
 
-* show: @true@ to show the labels and @false@ to disable
-* showAsHtml: @true@ to show labels using DIVs and @false@ to use HTMLCanvasElement.fillText (default). You must load plot.css if using this.
-* showLastValue: @true@ only shows the last value in the series (for the y-axis); @false@ shows all the values
+* show: @true@ to show the labels and @false@ to disable (default: false)
+* showAsHtml: @true@ to show labels using DIVs and @false@ to use HTMLCanvasElement.fillText. You must load plot.css if using this. (default: false)
+* showLastValue: @true@ only shows the last value in the series (for the y-axis); @false@ shows all the values. (default: false)
 
 h3. Examples
 
