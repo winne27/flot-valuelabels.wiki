@@ -29,10 +29,14 @@ shows all the values|false|
 |showMaxValue|true
 false|only shows the max value in the series
 shows all the values|false|
-|align|'start' or 'left'
+|align|'start'
+'left'
 'center'
-'end' or 'right'|label text start at the middle
+'end'
+'right'|label text starts at the middle
+label text starts at the middle
 label is centered
+label ends at the middle
 label ends at the middle|'center'|
 |hideZero|true
 false|hides zero values|false|
