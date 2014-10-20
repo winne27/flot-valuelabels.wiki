@@ -57,7 +57,8 @@ xoffsetLast
 yoffsetLast|Number|sets x and y offsets in pixel for all 
 labels, the min-label, the max-label or the last-label. 
 Can be used for fine-tuning the position of the labels. 
-A yoffset of about 18 places the label below the line.|0|
+A yoffset of about 18 e.g. places the 
+label below the line.|0|
 |font|size family|example: "9pt 'Trebuchet MS'"||
 |font-color|CSS-Color|example: '#ff44DD' or 'darkblue'||
 |labelFormatter|Function|can be used for formatting the label: 
