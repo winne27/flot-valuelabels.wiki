@@ -6,24 +6,6 @@ The main purpose here is to be able to show the y-axis value inside the canvas, 
 
 Since the chart prints nicely and "Flot":http://code.google.com uses HTMLCanvasElement, I thought that giving the canvas' fillText function a try I could print these charts the way I needed. It worked.
 
-Also, I had a requirement in which I needed to show only the last value of the series inside the chart. Check it out in the Usage section below.
-
-h2. Gallery
-
-Value Labels with HTML Output (@showAsHtml: true@): 
-
-!http://leonardoeloy.com/flot-valuelabels/flot_with_html.png!
-
-When you try to print using normal HTML Output, the labels aren't aligned:
-
-!http://leonardoeloy.com/flot-valuelabels/flot_print_preview_problem.png!
-
-And finally, Value Labels with HTMLCanvasElement.fillText (default):
-
-!http://leonardoeloy.com/flot-valuelabels/flot_with_canvas.png!
-
-Notice you can switch back to HTML any time you want.
-
 h2. Usage
 
 Value Labels is quite simple to be used. Just place jquery.flot.valuelabels.js in your JavaScript public directory and load it after Flot.
