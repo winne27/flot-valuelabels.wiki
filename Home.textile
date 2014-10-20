@@ -38,7 +38,8 @@ false|hides zero values|false|
 |hideSame|true
 false|hides consecutive labels of the same value|false|
 |plotAxis|'x' or 'y'|Set to the axis values you wish to plot|'y'|
-|useDecimalComma|true
+|useDecimal
+Comma|true
 false|use a comma as decimal sign
 use a dot as decimal sign|false|
 |xoffset
