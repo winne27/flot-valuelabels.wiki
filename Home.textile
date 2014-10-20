@@ -14,20 +14,20 @@ h2. Options
 
 |_.Option |_.Values |_.Description |_.Default |
 |show  |true
-false  |Show the labels
-don't show|false|
+false  |Show the labels|false|
 |showAsHtml|true
 .
-false| to show labels using DIVs, plot.css is needed - deprecated
+false| to show labels using DIVs - 
+plot.css is needed - deprecated
 use HTMLCanvasElement.fillText.|false|
 |showLastValue|true
 false|only shows the last value in the series
 shows all the values|false|
 |showMinValue|true
-false|only shows the minimal value in the series
+false|only shows the min value in the series
 shows all the values|false|
 |showMaxValue|true
-false|only shows the maximal value in the series
+false|only shows the max value in the series
 shows all the values|false|
 |align|'start' or 'left'
 'center'
