@@ -1,4 +1,4 @@
-h1. Introduction
+h2. Introduction
 
 This is a fork of Value Labels, a "Flot":http://code.google.com/p/flot/ plugin originally developed by "Petr Blahos":http://sites.google.com/site/petrsstuff/projects/flotvallab.
 
@@ -8,7 +8,7 @@ Since the chart prints nicely and "Flot":http://code.google.com uses HTMLCanvasE
 
 Also, I had a requirement in which I needed to show only the last value of the series inside the chart. Check it out in the Usage section below.
 
-h1. Gallery
+h2. Gallery
 
 Value Labels with HTML Output (@showAsHtml: true@): 
 
@@ -24,21 +24,13 @@ And finally, Value Labels with HTMLCanvasElement.fillText (default):
 
 Notice you can switch back to HTML any time you want.
 
-h1. Usage
+h2. Usage
 
 Value Labels is quite simple to be used. Just place the plugin in your JavaScript public directory and load it after Flot.
 
-h3. Options
+h2. Options
 
-* show: @true@ to show the labels and @false@ to disable (default: @false@)
-* showAsHtml: @true@ to show labels using DIVs and @false@ to use HTMLCanvasElement.fillText. You must load plot.css if using this. (default: @false@)
-* showLastValue: @true@ only shows the last value in the series (for the y-axis); @false@ shows all the values. (default: @false@)
-* hideSame: @true@ hides consecutive labels of the same value, @false@ show them all. (default: @false@)
-* hideZero: @true@ hides zero values (default: @false@)
-* plotAxis: Set to the axis values you wish to plot. (default: 'y')
-* align: aligns the labels. Possible values are 'start', 'left', 'center' and 'right'. (default: 'start')
-
-|_.Options |_.Values |_.Description |_.Default |
+|_.Option |_.Values |_.Description |_.Default |
 |show  |true
 false  |Show the labels
 don't show|false|
@@ -54,6 +46,31 @@ shows all the values|false|
 |showMaxValue|true
 false|only shows the maximal value in the series (for the y-axis)
 shows all the values|false|
+|align|'start' or 'left'
+'center'
+'end' or 'right'|label text start at the middle
+label is centered
+label ends at the middle|'center'|
+|hideZero|true
+false|hides zero values|false|
+|hideSame|true
+false|hides consecutive labels of the same value|false|
+|plotAxis|'x' or 'y'|Set to the axis values you wish to plot|'y'|
+|useDecimalComma|true
+false|use a comma as decimal sign
+use a dot as decimal sign|false|
+|xoffset
+yoffset
+xoffsetMin
+yoffsetMin
+xoffsetMax
+yoffsetMax
+xoffsetLast
+yoffsetLast|Number|sets x and y offsets in pixel for all labels, the min-label, the max-label or the last-label. Can be used for fine-tuning the position of the labels. A yoffset of about 18 places the label below the line.|0|
+|font|size family|example: "9pt 'Trebuchet MS'"||
+|font-color|CSS-Color|example: '#ff44DD' or 'darkblue'||
+|labelFormatter|JS-Function|can be used for formatting the label: rounding, decimal signs, prefix like $ or €, ...
+see example below|| 
 
 h3. Examples
 
@@ -61,7 +78,10 @@ pre. var data_a = { label: "Series A", data: [ [1, 10], [2, 20], [3, 30] ] };
 var data_b = { label: "Series B", data: [ [1, 30], [2, 20], [3, 10] ] };
 var options = [
   valueLabels: {
-   show: true
+   show: true,
+   labelFormatter = function(v){
+      return '€' + v;
+   } 
   }
 ];
 var plot = $.plot($('#placeholder'), [data_a, data_b], options);
