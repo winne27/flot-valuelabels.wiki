@@ -21,13 +21,13 @@ don't show|false|
 false| to show labels using DIVs, plot.css is needed - deprecated
 use HTMLCanvasElement.fillText.|false|
 |showLastValue|true
-false|only shows the last value in the series (for the y-axis)
+false|only shows the last value in the series
 shows all the values|false|
 |showMinValue|true
-false|only shows the minimal value in the series (for the y-axis)
+false|only shows the minimal value in the series
 shows all the values|false|
 |showMaxValue|true
-false|only shows the maximal value in the series (for the y-axis)
+false|only shows the maximal value in the series
 shows all the values|false|
 |align|'start' or 'left'
 'center'
@@ -50,13 +50,13 @@ yoffsetMin
 xoffsetMax
 yoffsetMax
 xoffsetLast
-yoffsetLast|Number|sets x and y offsets in pixel for all labels, 
-the min-label, the max-label or the last-label. Can be used 
-for fine-tuning the position of the labels. 
+yoffsetLast|Number|sets x and y offsets in pixel for all 
+labels, the min-label, the max-label or the last-label. 
+Can be used for fine-tuning the position of the labels. 
 A yoffset of about 18 places the label below the line.|0|
 |font|size family|example: "9pt 'Trebuchet MS'"||
 |font-color|CSS-Color|example: '#ff44DD' or 'darkblue'||
-|labelFormatter|JS-Function|can be used for formatting the label: 
+|labelFormatter|Function|can be used for formatting the label: 
 rounding, decimal signs, prefix like $ or €, ...
 see example below|| 
 
