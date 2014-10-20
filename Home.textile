@@ -26,7 +26,7 @@ Notice you can switch back to HTML any time you want.
 
 h2. Usage
 
-Value Labels is quite simple to be used. Just place the plugin in your JavaScript public directory and load it after Flot.
+Value Labels is quite simple to be used. Just place jquery.flot.valuelabels.js in your JavaScript public directory and load it after Flot.
 
 h2. Options
 
