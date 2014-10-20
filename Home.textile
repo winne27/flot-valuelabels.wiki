@@ -38,6 +38,22 @@ h3. Options
 * plotAxis: Set to the axis values you wish to plot. (default: 'y')
 * align: aligns the labels. Possible values are 'start', 'left', 'center' and 'right'. (default: 'start')
 
+|_.Options |_.Values |_.Description |_.Default |
+|show  |true
+false  |Show the labels
+don't show|false|
+|showAsHtml|true
+false| to show labels using DIVs, plot.css is needed
+use HTMLCanvasElement.fillText.|false|
+|showLastValue|true
+false|only shows the last value in the series (for the y-axis)
+shows all the values|false|
+|showMinValue|true
+false|only shows the minimal value in the series (for the y-axis)
+shows all the values|false|
+|showMaxValue|true
+false|only shows the maximal value in the series (for the y-axis)
+shows all the values|false|
 
 h3. Examples
 
