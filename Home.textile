@@ -64,7 +64,9 @@ label below the line.|0|
 |labelFormatter|Function|can be used for formatting the label: 
 rounding, decimal signs, prefix like $ or €, ...
 see example below|| 
-
+|decimals|number
+false|round to number of decimals
+no rounding|false||
 h3. Examples
 
 pre. var data_a = { label: "Series A", data: [ [1, 10], [2, 20], [3, 30] ] };
