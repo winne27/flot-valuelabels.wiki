@@ -43,6 +43,9 @@ false|hides zero values|false|
 |hideSame|true
 false|hides consecutive labels of the same value|false|
 |plotAxis|'x' or 'y'|Set to the axis values you wish to plot|'y'|
+|decimals|number
+false|round to number of decimals
+no rounding|false|
 |useDecimal
 Comma|true
 false|use a comma as decimal sign
@@ -64,9 +67,6 @@ label below the line.|0|
 |labelFormatter|Function|can be used for formatting the label: 
 rounding, decimal signs, prefix like $ or €, ...
 see example below|| 
-|decimals|number
-false|round to number of decimals
-no rounding|false|
 
 h3. Examples
 
