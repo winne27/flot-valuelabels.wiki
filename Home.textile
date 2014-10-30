@@ -75,7 +75,7 @@ var data_b = { label: "Series B", data: [ [1, 30], [2, 20], [3, 10] ] };
 var options = [
   valueLabels: {
    show: true,
-   labelFormatter = function(v){
+   labelFormatter: function(v){
       return '€' + v;
    } 
   }
