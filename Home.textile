@@ -29,6 +29,7 @@ shows all the values|false|
 |showMaxValue|true
 false|only shows the max value in the series
 shows all the values|false|
+|||showLastValue, showMinValue and showMaxValue can be used together||
 |align|'start'
 'left'
 'center'
