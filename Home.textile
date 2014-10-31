@@ -60,7 +60,7 @@ place in the middle
 place at bottom of the plot|'top'|
 |valignLast
 valignMin
-valignMax||set valign only for last, min ot max label|valign| 
+valignMax||set valign only for last, min or max label|valign|
 |xoffset
 yoffset
 xoffsetMin
