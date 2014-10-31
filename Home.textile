@@ -12,72 +12,196 @@ Value Labels is quite simple to be used. Just place jquery.flot.valuelabels.js i
 
 h2. Options
 
-|_.Option |_.Values |_.Description |_.Default |
-|show  |true
-false  |Show the labels|false|
-|showAsHtml|true
-.
-false| to show labels using DIVs - 
-plot.css is needed - deprecated
-use HTMLCanvasElement.fillText.|false|
-|showLastValue|true
-false|only shows the last value in the series
-shows all the values|false|
-|showMinValue|true
-false|only shows the min value in the series
-shows all the values|false|
-|showMaxValue|true
-false|only shows the max value in the series
-shows all the values|false|
-|||showLastValue, showMinValue and showMaxValue can be used together||
-|hideZero|true
-false|hides zero values|false|
-|hideSame|true
-false|hides consecutive labels of the same value|false|
-|plotAxis|'x' or 'y'|Set to the axis values you wish to plot|'y'|
-|decimals|number
-false|round to number of decimals
-no rounding|false|
-|useDecimal
-Comma|true
-false|use a comma as decimal sign
-use a dot as decimal sign|false|
-|align|'start'
-'left'
-'center'
-'end'
-'right'|label text starts at the middle
-label text starts at the middle
-label is centered
-label ends at the middle
-label ends at the middle|'center'|
-|valign|'top'
-'below'
-'middle'
-'bottom'|place above the line
-place below the line
-place in the middle
-place at bottom of the plot|'top'|
-|valignLast
-valignMin
-valignMax||set valign only for last, min or max label|valign|
-|xoffset
-yoffset
-xoffsetMin
-yoffsetMin
-xoffsetMax
-yoffsetMax
-xoffsetLast
-yoffsetLast|Number|sets x and y offsets in pixel for all 
-labels, the min-label, the max-label or the last-label. 
-Can be used for fine-tuning the position of the labels. 
-A yoffset of about 18 e.g. places the 
-label below the line.|0|
-|font|size family|example: "9pt 'Trebuchet MS'"||
-|font-color|CSS-Color|example: '#ff44DD' or 'darkblue'||
-|labelFormatter|Function|can be used for formatting the label: 
-rounding, decimal signs, prefix like $ or €, ...
-see example below|| 
+<table>
+ <tr>
+  <td><b>Option</b></td>
+  <td><b>Values</b></td>
+  <td><b>Description</b></td>
+  <td><b>Default</b></td>
+ </tr>
+ <tr>
+  <td rowspan="2">show</td>
+  <td>true</td>
+  <td>Show the labels</td>
+  <td rowspan="2">false</td>
+ </tr>
+ <tr>
+  <td>false</td>
+  <td>disable labels</td>
+ </tr>
+
+ <tr>
+  <td rowspan="2">showAsHtml</td>
+  <td>true</td>
+  <td>to show labels using DIVs - plot.css is needed - deprecated</td>
+  <td rowspan="2">false</td>
+ </tr>
+ <tr>
+  <td>false</td>
+  <td>use HTMLCanvasElement.fillText</td>
+ </tr>
+
+ <tr>
+  <td rowspan="2">showLastValue</td>
+  <td>true</td>
+  <td>only shows the last value in the series</td>
+  <td rowspan="2">false</td>
+ </tr>
+ <tr>
+  <td>false</td>
+  <td>shows all the values</td>
+ </tr>
+
+ <tr>
+  <td rowspan="2">showMinValue</td>
+  <td>true</td>
+  <td>only shows the min value in the series</td>
+  <td rowspan="2">false</td>
+ </tr>
+ <tr>
+  <td>false</td>
+  <td>shows all the values</td>
+ </tr>
+
+ <tr>
+  <td rowspan="2">showMaxValue</td>
+  <td>true</td>
+  <td>only shows the max value in the series</td>
+  <td rowspan="2">false</td>
+ </tr>
+ <tr>
+  <td>false</td>
+  <td>shows all the values</td>
+ </tr>
+
+ <tr>
+  <td colspan="4">showLastValue, showMinValue and showMaxValue can be used together</td>
+ </tr>
+
+ <tr>
+  <td rowspan="2">hideZero</td>
+  <td>true</td>
+  <td rowspan="2">hide zero values</td>
+  <td rowspan="2">false</td>
+ </tr>
+ <tr>
+  <td>false</td>
+ </tr>
+
+ <tr>
+  <td rowspan="2">hideSame</td>
+  <td>true</td>
+  <td rowspan="2">hides consecutive labels of the same value</td>
+  <td rowspan="2">false</td>
+ </tr>
+ <tr>
+  <td>false</td>
+ </tr>
+
+ <tr>
+  <td rowspan="2">plotAxis</td>
+  <td>'x'</td>
+  <td rowspan="2">set to the axis values you wish to plot</td>
+  <td rowspan="2">false</td>
+ </tr>
+ <tr>
+  <td>'y'</td>
+ </tr>
+
+ <tr>
+  <td rowspan="2">decimals</td>
+  <td>number</td>
+  <td>round to number of decimals (number >= 0)</td>
+  <td rowspan="2">false</td>
+ </tr>
+ <tr>
+  <td>false</td>
+  <td>no rounding</td>
+ </tr>
+
+ <tr>
+  <td rowspan="2">useDecimalComma</td>
+  <td>true</td>
+  <td>use a comma as decimal sign</td>
+  <td rowspan="2">false</td>
+ </tr>
+ <tr>
+  <td>false</td>
+  <td>use a dot as decimal sign</td>
+ </tr>
+
+ <tr>
+  <td rowspan="5">align</td>
+  <td>'start'</td>
+  <td rowspan="2">label text starts at the middle</td>
+  <td rowspan="5">'center'</td>
+ </tr>
+ <tr>
+  <td>'left'</td>
+ </tr>
+ <tr>
+  <td>'center'</td>
+  <td>label is centered</td>
+ </tr>
+ <tr>
+  <td>'end'</td>
+  <td rowspan="2">label text ends at the middle</td>
+ </tr>
+ <tr>
+  <td>'right'</td>
+ </tr>
+
+ <tr>
+  <td rowspan="5">valign</td>
+  <td>'top'</td>
+  <td>place label above the line</td>
+  <td rowspan="5">'above'</td>
+ </tr>
+ <tr>
+  <td>'above'</td>
+  <td>place label above the line</td>
+ </tr>
+ <tr>
+  <td>'below'</td>
+  <td>place label below the line</td>
+ </tr>
+ <tr>
+  <td>'middle'</td>
+  <td>place label in the middle</td>
+ </tr>
+ <tr>
+  <td>'bottom'</td>
+  <td>place label at bottom of the plot</td>
+ </tr>
+
+ <tr>
+  <td>valign</td>
+  <td>valignLast<br>valognMin<br>valignMax</td>
+  <td>set valign only for last, min or max label</td>
+  <td>valign</td>
+ </tr>
+
+ <tr>
+  <td>font</td>
+  <td>size family</td>
+  <td>example: “9pt ‘Trebuchet MS’”</td>
+  <td></td>
+ </tr>
+
+ <tr>
+  <td>font-color</td>
+  <td>CSS-color</td>
+  <td>example: ‘#ff44DD’ or ‘darkblue’</td>
+  <td></td>
+ </tr>
+
+ <tr>
+  <td>labelFormatter</td>
+  <td>function</td>
+  <td>can be used for formatting the label:<br>rounding, decimal signs, prefix like $ or €, … <br>see example below</td>
+  <td></td>
+ </tr>
+</table>
 
 h3. Examples
 
