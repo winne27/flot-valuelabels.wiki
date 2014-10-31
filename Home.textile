@@ -30,15 +30,6 @@ shows all the values|false|
 false|only shows the max value in the series
 shows all the values|false|
 |||showLastValue, showMinValue and showMaxValue can be used together||
-|align|'start'
-'left'
-'center'
-'end'
-'right'|label text starts at the middle
-label text starts at the middle
-label is centered
-label ends at the middle
-label ends at the middle|'center'|
 |hideZero|true
 false|hides zero values|false|
 |hideSame|true
@@ -51,6 +42,25 @@ no rounding|false|
 Comma|true
 false|use a comma as decimal sign
 use a dot as decimal sign|false|
+|align|'start'
+'left'
+'center'
+'end'
+'right'|label text starts at the middle
+label text starts at the middle
+label is centered
+label ends at the middle
+label ends at the middle|'center'|
+|valign|'top'
+'below'
+'middle'
+'bottom'|place above the line
+place below the line
+place in the middle
+place at bottom of the plot|'top'|
+|valignLast
+valignMin
+valignMax||set valign only for last, min ot max label|valign| 
 |xoffset
 yoffset
 xoffsetMin
