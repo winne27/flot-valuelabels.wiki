@@ -216,3 +216,6 @@ var options = [
   }
 ];
 var plot = $.plot($('#placeholder'), [data_a, data_b], options);
+
+h5. more Examples
+see [here](https://github.com/winne27/flot-valuelabels/blob/master/example.html).
