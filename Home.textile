@@ -189,7 +189,7 @@ h2. Options
  </tr>
 
  <tr>
-  <td>font-color</td>
+  <td>fontcolor</td>
   <td>CSS-color</td>
   <td>example: ‘#ff44DD’ or ‘darkblue’</td>
   <td></td>
