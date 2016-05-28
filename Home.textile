@@ -125,7 +125,7 @@ h2. Options
   <td rowspan="2">false</td>
  </tr>
  <tr>
-  <td>true</td>
+  <td>false</td>
  </tr>
 
  <tr>
