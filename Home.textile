@@ -128,6 +128,39 @@ h2. Options
   <td>false</td>
  </tr>
 
+<tr>
+    <td rowspan="2">useBackground</td>
+    <td>true</td>
+    <td rowspan="2">use boxed labels with background color</td>
+    <td rowspan="2">false</td>
+ </tr>
+ <tr>
+    <td>false</td>
+ </tr>
+<tr>
+    <td>backgroundColor</td>
+    <td>CSS-color</td>
+    <td>background color of boxed labels</td>
+    <td>#CCCCCC</td>
+ </tr>
+
+<tr>
+    <td rowspan="2">useBorder</td>
+    <td>true</td>
+    <td rowspan="2">use boxed labels with border</td>
+    <td rowspan="2">false</td>
+ </tr>
+ <tr>
+    <td>false</td>
+ </tr>
+
+<tr>
+    <td>borderColor</td>
+    <td>CSS-color</td>
+    <td>border color of boxed labels</td>
+    <td>#999999</td>
+ </tr>
+
  <tr>
   <td rowspan="2">plotAxis</td>
   <td>'x'</td>
