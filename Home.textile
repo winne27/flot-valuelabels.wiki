@@ -259,6 +259,20 @@ h2. Options
  </tr>
 
  <tr>
+  <td>xoffset</td>
+  <td>x = signed Integer</td>
+  <td>move label by x px horizontal (positive is right) </td>
+  <td></td>
+ </tr>
+
+ <tr>
+  <td>yoffset</td>
+  <td>y = signed Integer</td>
+  <td>move label by y px vertical (positive is down) </td>
+  <td></td>
+ </tr>
+
+ <tr>
   <td>labelFormatter</td>
   <td>function</td>
   <td>can be used for formatting the label:<br>rounding, decimal signs, prefix like $ or €, … <br>see example below</td>
