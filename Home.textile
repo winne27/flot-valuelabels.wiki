@@ -248,7 +248,7 @@ h2. Options
   <td>font</td>
   <td>size family</td>
   <td>example: “9pt ‘Trebuchet MS’”</td>
-  <td></td>
+  <td>9pt sans-serif</td>
  </tr>
 
  <tr>
