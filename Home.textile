@@ -215,7 +215,7 @@ h2. Options
  </tr>
 
  <tr>
-  <td rowspan="5">valign</td>
+  <td rowspan="5">valign<br>(for horizontal bars fixed to middle)</td>
   <td>'top'</td>
   <td>place label above the line</td>
   <td rowspan="5">'above'</td>
