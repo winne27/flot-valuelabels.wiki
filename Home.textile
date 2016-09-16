@@ -196,7 +196,7 @@ h2. Options
  <tr>
   <td rowspan="5">align</td>
   <td>'start'</td>
-  <td rowspan="2">label text starts at the middle</td>
+  <td rowspan="2">label text starts at position of point</td>
   <td rowspan="5">'center'</td>
  </tr>
  <tr>
@@ -208,7 +208,7 @@ h2. Options
  </tr>
  <tr>
   <td>'end'</td>
-  <td rowspan="2">label text ends at the middle</td>
+  <td rowspan="2">label text ends at position of point</td>
  </tr>
  <tr>
   <td>'right'</td>
