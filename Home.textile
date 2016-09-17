@@ -247,14 +247,24 @@ h2. Options
  </tr>
 
  <tr>
-  <td>xoffset</td>
+  <td>
+   xoffset
+   xoffsetMin
+   xoffsetMax
+   xoffsetLast
+  </td>
   <td>x = signed Integer</td>
   <td>move label by x px horizontal (positive is right) </td>
   <td></td>
  </tr>
 
  <tr>
-  <td>yoffset</td>
+  <td>
+   yoffset
+   yoffsetMin
+   yoffsetMax
+   yoffsetLast
+  </td>
   <td>y = signed Integer</td>
   <td>move label by y px vertical (positive is down) </td>
   <td></td>
