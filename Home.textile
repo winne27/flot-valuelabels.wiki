@@ -107,16 +107,6 @@ h2. Options
  </tr>
 
  <tr>
-  <td rowspan="2">insideBar</td>
-  <td>true</td>
-  <td rowspan="2">assume label appears inside bar: if horizontal bar is smaller than label, move label next to bar (reverse align, offset and colour)</td>
-  <td rowspan="2">false</td>
- </tr>
- <tr>
-  <td>false</td>
- </tr>
-
- <tr>
   <td rowspan="2">showShadow</td>
   <td>true</td>
   <td rowspan="2">false to not use canvas text shadow effect</td>
