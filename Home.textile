@@ -2,9 +2,7 @@ h2. Introduction
 
 This is a fork of Value Labels, a "Flot":http://code.google.com/p/flot/ plugin originally developed by "Petr Blahos":http://sites.google.com/site/petrsstuff/projects/flotvallab.
 
-The main purpose here is to be able to show the y-axis value inside the canvas, providing a better understanding of the graph. Petr's version did this by appending DIVs to the canvas, which works perfectly. But when printing the page, these DIVs lose their absolute position, and that's when we hear clients screaming!
-
-Since the chart prints nicely and "Flot":http://code.google.com uses HTMLCanvasElement, I thought that giving the canvas' fillText function a try I could print these charts the way I needed. It worked.
+The main purpose here is to be able to show the y-axis value or the x-axis value for horizontal bars inside the canvas, providing a better understanding of the graph. 
 
 h2. Usage
 
