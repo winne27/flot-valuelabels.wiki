@@ -226,8 +226,8 @@ h2. Options
  </tr>
 
  <tr>
-  <td>valign</td>
   <td>valignLast<br>valignMin<br>valignMax</td>
+  <td>same as valign</td>
   <td>set valign only for last, min or max label</td>
   <td>valign</td>
  </tr>
