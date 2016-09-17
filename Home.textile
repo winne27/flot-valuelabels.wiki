@@ -33,7 +33,7 @@ h2. Options
  <tr>
   <td rowspan="2">showAsHtml</td>
   <td>true</td>
-  <td>to show labels using DIVs - plot.css is needed - deprecated</td>
+  <td>to show labels using DIVs - plot.css is needed - not supported anymore</td>
   <td rowspan="2">false</td>
  </tr>
  <tr>
