@@ -245,7 +245,7 @@ h2. Options
   <td>fontcolor</td>
   <td>CSS-color</td>
   <td>example: ‘#ff44DD’ or ‘darkblue’</td>
-  <td></td>
+  <td>color of line or bar</td>
  </tr>
 
  <tr>
