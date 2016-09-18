@@ -212,6 +212,25 @@ h2. Options
  </tr>
 
  <tr>
+  <td rowspan="4">horizAlign<br>(for horizontal bars only)</td>
+  <td>'outside'</td>
+  <td>label is set right of bar for positive and left of bar for negaive values</td>
+  <td rowspan="4">'outside'</td>
+ </tr>
+ <tr>
+  <td>'insideMax'</td>
+  <td>label is placed inside at the end of the bar</td>
+ </tr>
+ <tr>
+  <td>'insideCenter'</td>
+  <td>label is in the bar centered</td>
+ </tr>
+ <tr>
+  <td>'insideZero'</td>
+  <td>label is placed near the zero axis</td>
+ </tr>
+
+ <tr>
   <td>valignLast<br>valignMin<br>valignMax</td>
   <td>same as valign</td>
   <td>set valign only for last, min or max label</td>
