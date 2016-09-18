@@ -175,7 +175,7 @@ h2. Options
   <td rowspan="5">align<br>(ignored for horizontel bars)</td>
   <td>'start'</td>
   <td rowspan="2">label text starts at position of point</td>
-  <td rowspan="5">'center'</td>
+  <td rowspan="4">'center'</td>
  </tr>
  <tr>
   <td>'left'</td>
