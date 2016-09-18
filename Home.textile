@@ -196,6 +196,7 @@ h2. Options
   <td rowspan="4">valign<br>(for horizontal bars fixed to middle)</td>
   <td>'above'</td>
   <td>place label above the line</td>
+  <td rowspan="4">'above'</td>
  </tr>
  <tr>
   <td>'below'</td>
@@ -249,7 +250,7 @@ h2. Options
   <td>yoffset</td>
   <td>signed Integer</td>
   <td>move label by value px vertical (positive is down) </td>
-  <td></td>
+  <td>0</td>
  </tr>
 
  <tr>
