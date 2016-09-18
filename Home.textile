@@ -175,7 +175,7 @@ h2. Options
   <td rowspan="5">align<br>(ignored for horizontel bars)</td>
   <td>'start'</td>
   <td rowspan="2">label text starts at position of point</td>
-  <td rowspan="4">'center'</td>
+  <td rowspan="5">'center'</td>
  </tr>
  <tr>
   <td>'left'</td>
@@ -193,7 +193,7 @@ h2. Options
  </tr>
 
  <tr>
-  <td rowspan="5">valign<br>(for horizontal bars fixed to middle)</td>
+  <td rowspan="4">valign<br>(for horizontal bars fixed to middle)</td>
   <td>'above'</td>
   <td>place label above the line</td>
  </tr>
