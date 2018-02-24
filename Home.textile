@@ -279,6 +279,14 @@ h2. Options
   <td>yoffset</td>
  </tr>
 
+<tr>
+  <td>rotate</td>
+  <td>signed Integer</td>
+  <td>rotate label by value degree clockwise </td>
+  <td>0</td>
+ </tr>
+
+
 
  <tr>
   <td>labelFormatter</td>
